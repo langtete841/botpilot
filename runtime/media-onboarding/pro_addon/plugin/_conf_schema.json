@@ -1,0 +1,85 @@
+{
+  "voice": {
+    "description": "QQ本地系统合成语音开关",
+    "type": "bool",
+    "default": false
+  },
+  "meme": {
+    "description": "原创表情跟随开关",
+    "type": "bool",
+    "default": true
+  },
+  "image": {
+    "description": "百炼生图开关（可能计费）",
+    "type": "bool",
+    "default": false
+  },
+  "voice_probability": {
+    "description": "语音概率 0~1",
+    "type": "float",
+    "default": 0.2
+  },
+  "meme_probability": {
+    "description": "表情概率 0~1",
+    "type": "float",
+    "default": 0.15
+  },
+  "image_daily_limit": {
+    "description": "每日生图请求上限 1~20",
+    "type": "int",
+    "default": 5
+  },
+  "image_cooldown_seconds": {
+    "description": "生图冷却秒数 10~3600",
+    "type": "int",
+    "default": 90
+  },
+  "image_key": {
+    "description": "旧版字段（弃用，保持为空）；请在机器人部署中输入本次进程会话 Key",
+    "type": "string",
+    "default": "",
+    "secret": true
+  },
+  "image_workspace": {
+    "description": "北京业务空间 ID，可留空使用共享端点",
+    "type": "string",
+    "default": ""
+  },
+  "sticker_png_b64": {
+    "description": "客户授权的静态 PNG；Base64，不填写则原创笑脸",
+    "type": "string",
+    "default": "",
+    "secret": true
+  },
+  "sticker_rights_confirmed": {
+    "description": "已确认客户有图片使用权",
+    "type": "bool",
+    "default": false
+  },
+  "voice_provider": {
+    "description": "语音来源（Azure付费 / Windows私测）",
+    "type": "string",
+    "default": "azure_paid",
+    "options": [
+      "azure_paid",
+      "windows_private"
+    ]
+  },
+  "azure_tts_region": {
+    "description": "Azure 全球资源所在区域",
+    "type": "string",
+    "default": "eastasia",
+    "options": [
+      "eastasia",
+      "southeastasia",
+      "japaneast",
+      "eastus",
+      "westeurope"
+    ]
+  },
+  "azure_tts_paid_confirmed": {
+    "description": "确认付费层、数据授权、费用和条款",
+    "type": "bool",
+    "default": false
+  }
+}

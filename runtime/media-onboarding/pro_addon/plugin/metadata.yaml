@@ -1,0 +1,6 @@
+name: botpilot_pro_media
+display_name: 机器人部署 Pro 原创媒体扩展
+desc: "本地合成语音、原创表情及用户授权的百炼生图（默认关闭效果）"
+author: BotPilot
+version: "0.4.3"
+astrbot_version: "==4.30.3"

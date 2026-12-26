@@ -1,0 +1,72 @@
+{
+  "version": "20261226-1",
+  "notes": "格式只用于本地推测，不证明来源或可用性。模型沿用 Opt4 固定默认；实际测试之前需确认服务商。",
+  "rules": [
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "url": "https://api.deepseek.com/v1",
+      "models": [
+        "deepseek-flash",
+        "deepseek-v4-flash"
+      ],
+      "pattern": "^sk-[A-Za-z0-9_-]{12,256}$",
+      "confidence": "ambiguous"
+    },
+    {
+      "id": "qwen",
+      "name": "通义千问",
+      "url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "models": [
+        "qwen-turbo",
+        "qwen-plus"
+      ],
+      "pattern": "^sk-[A-Za-z0-9_-]{12,256}$",
+      "confidence": "ambiguous"
+    },
+    {
+      "id": "glm",
+      "name": "智谱",
+      "url": "https://open.bigmodel.cn/api/paas/v4",
+      "models": [
+        "glm-4-flash-250414",
+        "glm-4-flash"
+      ],
+      "pattern": "^[A-Za-z0-9_-]{16,128}\\.[A-Za-z0-9_-]{8,128}$",
+      "confidence": "distinct-format-confirm"
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "url": "https://api.moonshot.cn/v1",
+      "models": [
+        "moonshot-v1-8k"
+      ],
+      "pattern": "^sk-[A-Za-z0-9_-]{12,256}$",
+      "confidence": "ambiguous"
+    },
+    {
+      "id": "siliconflow",
+      "name": "硅基流动",
+      "url": "https://api.siliconflow.cn/v1",
+      "models": [
+        "Qwen/Qwen3.5-4B",
+        "deepseek-ai/DeepSeek-V3.2"
+      ],
+      "pattern": "^sk-[A-Za-z0-9_-]{12,256}$",
+      "confidence": "ambiguous"
+    },
+    {
+      "id": "tencent",
+      "name": "腾讯混元 TokenHub",
+      "url": "https://tokenhub.tencentmaas.com/v1",
+      "models": [
+        "hy4-flash",
+        "hy4",
+        "hy3"
+      ],
+      "pattern": "^sk-[A-Za-z0-9_-]{12,256}$",
+      "confidence": "ambiguous"
+    }
+  ]
+}

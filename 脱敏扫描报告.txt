@@ -1,0 +1,1 @@
+Opt6 静态发行树从精确 Opt5 基线增量生成，无 astrbot-data、实际运行日志、凭据、真实账号/聊天记录、私钥、管理员令牌、邀请码、预置 API Key 或登录态；测试脚本使用一次性合成值，原 EXE、服务器配置、公开信任根不变。Windows Defender/SmartScreen未真机测试，不宣称不报毒。

@@ -1,0 +1,9 @@
+{
+  "status": "blocked_pending_verified_commercial_permission_and_real_account_binding",
+  "release_tag": "v4.18.42",
+  "candidate_mirror_sha256": "77397ac38d66f46383e48f08f35d5f9d37ec575c22069f62d6c600e73b4521ed",
+  "candidate_bytes": 124162399,
+  "candidate_archive_source": "juju114514/napcat-mirror",
+  "simple3_package_sha256": "e9e6f48525e4ddf8a9fcafed9004eaa93ffc94e4f28648ff6005177c693b32a6",
+  "authorized_for_use": false
+}

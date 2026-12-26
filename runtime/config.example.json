@@ -1,0 +1,30 @@
+{
+  "api_key": "<客户自己填>",
+  "astrbot_webui": "http://localhost:6185",
+  "base_url": "https://api.deepseek.com/v1",
+  "mirrors": {
+    "github": [
+      "edgeone.gh-proxy.org",
+      "gh-proxy.org",
+      "cdn.gh-proxy.org",
+      "gh-proxy.com",
+      "hk.gh-proxy.org",
+      "ghproxy.net",
+      "mirror.ghproxy.com",
+      "ghps.cc",
+      "github.com直连"
+    ],
+    "pypi": [
+      "pypi.tuna.tsinghua.edu.cn",
+      "mirrors.aliyun.com",
+      "pypi.mirrors.ustc.edu.cn",
+      "mirrors.cloud.tencent.com",
+      "pypi.org"
+    ]
+  },
+  "model": "deepseek-flash",
+  "napcat_webui": "http://localhost:6099",
+  "note": "仅为示例；请通过向导选择实际服务商并填写自己的 Key，不要把真实 Key 放入转发包。",
+  "onebot_ws": "ws://127.0.0.1:6199/ws",
+  "provider": "DeepSeek"
+}
